@@ -1,0 +1,8 @@
+Flask
+flask-cors
+pandas
+pydub
+imageio-ffmpeg
+SpeechRecognition
+deep-translator
+gunicorn
